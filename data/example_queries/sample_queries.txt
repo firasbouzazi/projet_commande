@@ -1,0 +1,37 @@
+# Sample Natural Language Queries
+
+## Revenue & Sales Analysis
+- Show total revenue by region in 2023
+- What is the total sales amount for each country?
+- List all orders with amounts greater than $1000
+- Calculate average order value by month
+
+## Customer Analysis
+- Show all premium customers
+- List customers who haven't purchased in the last 3 months
+- What is the customer lifetime value by segment?
+- Compare customer counts across regions
+
+## Product Analysis
+- What are the top 5 selling products?
+- Show products with low stock (less than 50 units)
+- List all electronics products and their prices
+- Which categories generate the most revenue?
+
+## Cross-Database Queries (Federated)
+- Show customer names with their total order amounts
+- List premium customers and their order history
+- Compare customer segments with their average order values
+- Show customers from Europe and their recent orders
+
+## Aggregations
+- Count total customers by region
+- Sum of all order amounts by status
+- Average product price by category
+- Total quantity sold per product
+
+## Time-based Queries
+- Show orders from October 2023
+- List customers created in the last 6 months
+- What were the sales trends by month?
+- Show recent pending orders

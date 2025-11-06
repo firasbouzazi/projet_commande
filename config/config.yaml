@@ -1,0 +1,25 @@
+llm:
+  provider: ollama  # or huggingface
+  model: llama3.1:8b  # or mistral, codellama, etc.
+  base_url: http://127.0.0.1:11434  # Ollama default (use 127.0.0.1 instead of localhost)
+  temperature: 0.0
+  max_tokens: 2000
+
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  chunk_size: 800
+
+vector_store:
+  type: chroma
+  persist_directory: ./data/vector_index
+  collection_name: schema_index
+
+execution:
+  max_rows: 1000
+  timeout_seconds: 30
+  read_only: true
+
+logging:
+  level: INFO
+  file: logs/queries.log
+  mask_sensitive: true
